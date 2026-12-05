@@ -1,0 +1,5 @@
+## Session context
+- Current state: React/Vite Linktree MVP implemented at the project root. Dependencies installed; 3 Vitest tests pass, production build passes, and browser check at 320 px found no horizontal overflow. `docs/` briefs are preserved.
+- Decisions: Plain JavaScript/JSX, npm, `react-icons`, Vitest 5.1.2. No backend; Vite is for local development/preview and production output is static. Components, styles, tests, and links are split into files; link data lives in `src/data/links.js`. Later animations/transitions, custom cursor, and QR code are not included.
+- Files created/modified: Added root `index.html`, `package.json`, `package-lock.json`, `vite.config.js`, `README.md`; `src/App.jsx`, `src/main.jsx`, `src/styles.css`, components, link data, test/setup files, and `src/assets/profile.jpg`. Updated `docs/context.txt`; generated `dist/`.
+- Next steps: Replace project `#` links and generic social destinations in `src/data/links.js` with confirmed URLs. Run `npm run dev` and open the printed local URL; see `README.md` for testing on a phone.

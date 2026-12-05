@@ -1,0 +1,110 @@
+<!--
+HOMEWORK: Build your own portfolio, in 3 steps (one site, one folder)
+------------------------------------------------------------
+A portfolio is a page about you: who you are, what you made, how to reach you.
+Three files in this folder: index.html, style.css, script.js.
+Look at docs/lecture/04_javascript if you get stuck, but type your own.
+
+HOMEWORK 1: HTML (30 minutes). Work only in this file.
+  Sections: a header with your name and menu, About, Projects (2 or 3), Contact.
+  Use EVERY tag below at least once, with your own content:
+  [ ] <header>, <nav>, <main>, <section>, <article>, <footer>
+  [ ] <h1>, <h2>, <h3>, <p>
+  [ ] <img src="..." alt="...">          your photo (put it in images/)
+  [ ] <ul> and <li>                      your skills or your menu
+  [ ] <a href="...">                     menu links (href="#about") and your real links
+  [ ] <span>, <strong>, <em>
+  [ ] <button>                           a button (we use it in step 3)
+  Check: no red errors in the Console, every <img> has an alt.
+
+HOMEWORK 2: CSS (30 minutes). Work in style.css (already linked below).
+  [ ] :root variables for 3 colours, used with var(...)
+  [ ] body: font-family, background colour, margin: 0
+  [ ] header: display flex, space between name and menu
+  [ ] each project card: background, padding, border, border-radius
+  [ ] your photo: width, height, border-radius: 50%, object-fit: cover
+  [ ] links and buttons: colour, :hover
+  [ ] main: max-width and margin: 0 auto, so it sits in the middle
+  Try each value in DevTools first, then write it.
+
+HOMEWORK 3: dark mode button (20 minutes). Work in script.js.
+  [ ] In style.css: add body.dark with new colour variables
+  [ ] In script.js: find the button, listen for a click,
+      document.body.classList.toggle("dark")
+  [ ] The text is readable in both modes
+
+When done: push the folder to your GitHub repo. We rebuild it in React in Class 6.
+
+RULES
+  Ask AI to explain a line or an error, then type it yourself.
+  Simple and working beats big and broken.
+------------------------------------------------------------
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Homework 1: write your HTML below this line -->
+    <header>
+      <h1>Shaurya</h1>
+      <nav>
+        <ul>
+           <li><a href="#about">About</a></li>
+           <li><a href="#projects">Projects</a></li>
+           <li><a href="#contact">Socials</a></li>
+           <li><button id="theme-toggle">Dark Mode</button></li>
+       </ul>
+      </nav>
+    </header>
+    <main
+      <section id="about">
+        <h2>About Me</h2>
+        <img src="images/profile.jpg" alt="Portrait photo of Shaurya" class="profile-pic" />
+        <p>
+          Hi! I am Shaurya, a <strong>full-stack developer in training</strong> who enjoys building 
+          <span>clean, responsive websites</span> and learning <em>modern web technologies</em>
+        </p> 
+        <h3>My Skills</h3>
+        <ul>
+          <li>HTML & CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+        </ul>
+       </section>
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article class="project-card">
+        <h3>temperature converter</h3>
+        <p>A Python script that converts temperatures between Celsius and Fahrenheit.</p>
+        <a href="#">View Project</a>
+       </article>
+
+       <article class="project-card">
+        <h3>Even Numbers API</h3>
+        <p>A backend practice project to filter and serve even numbers.</p>
+        <a href="#">View Project </a>
+       </article>
+      </section>
+    </main
+
+    <footer id="contact">
+      <h3>Connect With Me</h3>
+      <ul>
+        <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+        <li><a href="https://github.com" target="_blank">Github</a></li>
+        <li><a href="https://snapchat.com" target="_blank">Snapchat</a></li>
+      </ul>
+    </footer>
+
+      
+    
+    
+    <script src="script.js"></script>
+  </body>
+</html>
